@@ -1,7 +1,7 @@
 {
-  "version": "1.0.3",
-  "url": "https://raw.githubusercontent.com/NRI12/NRI12-btool-updates/main/releases/btool-1.0.3.zip",
-  "sha256": "01e13f6429dc8a3cc5b13a75a2f28992b886d984c49082638ca37ea4c88da5e8",
+  "version": "1.0.4",
+  "url": "https://raw.githubusercontent.com/NRI12/NRI12-btool-updates/main/releases/btool-1.0.4.zip",
+  "sha256": "b324e5087c08ebc8cbf35209b207e6956400aade85053b92f17502f14d68dac2",
   "encoding": "raw",
-  "release_notes": "perf: throttle scroll, gop quet DOM, debounce observer; fix nhap nhay + gen-takeover"
+  "release_notes": "fix: hien dung phien ban tu binary (het ket 1.0.2); dong bo version.json"
 }
