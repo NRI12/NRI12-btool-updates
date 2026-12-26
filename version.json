@@ -1,7 +1,7 @@
 {
-  "version": "0.0.0",
-  "url": "https://raw.githubusercontent.com/NRI12/NRI12-btool-updates/main/releases/btool-0.0.0.zip",
-  "sha256": "",
+  "version": "1.0.1",
+  "url": "https://raw.githubusercontent.com/NRI12/NRI12-btool-updates/main/releases/btool-1.0.1.zip",
+  "sha256": "0c81cad1f983c402f7747e52d76a4bf70ec8bf83bd0315e41cd7ae9d91d8f2c3",
   "encoding": "raw",
-  "release_notes": "init"
+  "release_notes": "init Btool v1.0.1"
 }
