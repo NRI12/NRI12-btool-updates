@@ -1,7 +1,7 @@
 {
-  "version": "1.0.1",
-  "url": "https://raw.githubusercontent.com/NRI12/NRI12-btool-updates/main/releases/btool-1.0.1.zip",
-  "sha256": "0c81cad1f983c402f7747e52d76a4bf70ec8bf83bd0315e41cd7ae9d91d8f2c3",
+  "version": "1.0.2",
+  "url": "https://raw.githubusercontent.com/NRI12/NRI12-btool-updates/main/releases/btool-1.0.2.zip",
+  "sha256": "9be77aecb705cb966d7dbdc01d787a98976c9c33e95b1de35c8217437d48db71",
   "encoding": "raw",
-  "release_notes": "init Btool v1.0.1"
+  "release_notes": "feat: tach key theo app, verify_license check p_app"
 }
