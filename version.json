@@ -1,7 +1,7 @@
 {
-  "version": "1.0.2",
-  "url": "https://raw.githubusercontent.com/NRI12/NRI12-btool-updates/main/releases/btool-1.0.2.zip",
-  "sha256": "9be77aecb705cb966d7dbdc01d787a98976c9c33e95b1de35c8217437d48db71",
+  "version": "1.0.3",
+  "url": "https://raw.githubusercontent.com/NRI12/NRI12-btool-updates/main/releases/btool-1.0.3.zip",
+  "sha256": "01e13f6429dc8a3cc5b13a75a2f28992b886d984c49082638ca37ea4c88da5e8",
   "encoding": "raw",
-  "release_notes": "feat: tach key theo app, verify_license check p_app"
+  "release_notes": "perf: throttle scroll, gop quet DOM, debounce observer; fix nhap nhay + gen-takeover"
 }
