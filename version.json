@@ -1,7 +1,7 @@
 {
-  "version": "1.0.5",
-  "url": "https://raw.githubusercontent.com/NRI12/NRI12-btool-updates/main/releases/btool-1.0.5.zip",
-  "sha256": "deb01ab8a7a33eed0c2fdd7132df2285e77f2d5506b3e217af5fcf2a0209d837",
+  "version": "1.0.6",
+  "url": "https://raw.githubusercontent.com/NRI12/NRI12-btool-updates/main/releases/btool-1.0.6.zip",
+  "sha256": "05fa35709799b2e0e8b13b3f0dafaeeb43a54e1efd9acf4990484bd18e32d191",
   "encoding": "raw",
-  "release_notes": "Fix nhay so khi chuyen trang + toi uu render Insight (nhan truoc paint, giam tai moi batch)"
+  "release_notes": "Fix auto-update loi 'App executable not found' tren ban Nuitka onefile (dung sys.argv[0], backup/thay the 1 file exe)"
 }
