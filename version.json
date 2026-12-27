@@ -1,7 +1,7 @@
 {
   "version": "1.0.5",
   "url": "https://raw.githubusercontent.com/NRI12/NRI12-btool-updates/main/releases/btool-1.0.5.zip",
-  "sha256": "b324e5087c08ebc8cbf35209b207e6956400aade85053b92f17502f14d68dac2",
+  "sha256": "deb01ab8a7a33eed0c2fdd7132df2285e77f2d5506b3e217af5fcf2a0209d837",
   "encoding": "raw",
   "release_notes": "Fix nhay so khi chuyen trang + toi uu render Insight (nhan truoc paint, giam tai moi batch)"
 }
