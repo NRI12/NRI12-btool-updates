@@ -1,7 +1,7 @@
 {
-  "version": "1.0.4",
-  "url": "https://raw.githubusercontent.com/NRI12/NRI12-btool-updates/main/releases/btool-1.0.4.zip",
+  "version": "1.0.5",
+  "url": "https://raw.githubusercontent.com/NRI12/NRI12-btool-updates/main/releases/btool-1.0.5.zip",
   "sha256": "b324e5087c08ebc8cbf35209b207e6956400aade85053b92f17502f14d68dac2",
   "encoding": "raw",
-  "release_notes": "fix: hien dung phien ban tu binary (het ket 1.0.2); dong bo version.json"
+  "release_notes": "Fix nhay so khi chuyen trang + toi uu render Insight (nhan truoc paint, giam tai moi batch)"
 }
