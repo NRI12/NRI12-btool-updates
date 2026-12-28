@@ -1,7 +1,7 @@
 {
-  "version": "1.0.6",
-  "url": "https://raw.githubusercontent.com/NRI12/NRI12-btool-updates/main/releases/btool-1.0.6.zip",
-  "sha256": "05fa35709799b2e0e8b13b3f0dafaeeb43a54e1efd9acf4990484bd18e32d191",
+  "version": "1.0.7",
+  "url": "https://raw.githubusercontent.com/NRI12/NRI12-btool-updates/main/releases/btool-1.0.7.zip",
+  "sha256": "9e282eb5c3a8d776476aef66e0cffd05af72eb5f0054b90c0382dfcf05fb58a1",
   "encoding": "raw",
-  "release_notes": "Fix auto-update loi 'App executable not found' tren ban Nuitka onefile (dung sys.argv[0], backup/thay the 1 file exe)"
+  "release_notes": "Fix GUI khong hien tren may khac: build thieu plugin tk-inter + dong goi nham ten app.js thay vi index.js. Kem fix auto-update onefile."
 }
