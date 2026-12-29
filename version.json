@@ -1,7 +1,7 @@
 {
-  "version": "1.0.7",
-  "url": "https://raw.githubusercontent.com/NRI12/NRI12-btool-updates/main/releases/btool-1.0.7.zip",
-  "sha256": "9e282eb5c3a8d776476aef66e0cffd05af72eb5f0054b90c0382dfcf05fb58a1",
+  "version": "1.0.8",
+  "url": "https://raw.githubusercontent.com/NRI12/NRI12-btool-updates/main/releases/btool-1.0.8.zip",
+  "sha256": "6ba4e1ca23ef06e1a6aa861624269fd88cdd3ca0a2d2656867956a98c541d45f",
   "encoding": "raw",
-  "release_notes": "Fix GUI khong hien tren may khac: build thieu plugin tk-inter + dong goi nham ten app.js thay vi index.js. Kem fix auto-update onefile."
+  "release_notes": "Fix cot chi phi tren moi ket qua / luot xem: luon giu gia tri goc FB (= spend/so luong), khong nhan he so nua. Bo 2 checkbox do khoi UI."
 }
